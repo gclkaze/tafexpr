@@ -280,11 +280,11 @@ func (s JSONStackValue) Equals(other stackvalue.StackValue) bool {
 		}
 		opt := jsondiff.DefaultJSONOptions()
 
-		diff, diffString := jsondiff.Compare([]byte(currentString), []byte(otherString), &opt)
+		diff, _ := jsondiff.Compare([]byte(currentString), []byte(otherString), &opt)
 		if diff == jsondiff.FullMatch {
 			return true
 		}
-		log.Debug("JSON DIFF " + diffString)
+		log.Debug("JSON DIFF: the two JSON values differ")
 		return false //s.value == strV.value
 
 	}
@@ -301,10 +301,10 @@ func (s JSONStackValue) Equals(other stackvalue.StackValue) bool {
 	}
 	opt := jsondiff.DefaultJSONOptions()
 
-	diff, diffString := jsondiff.Compare([]byte(currentString), []byte(otherString), &opt)
+	diff, _ := jsondiff.Compare([]byte(currentString), []byte(otherString), &opt)
 	if diff == jsondiff.FullMatch {
 		return true
 	}
-	log.Debug("JSON DIFF " + diffString)
+	log.Debug("JSON DIFF: the two JSON values differ")
 	return false //s.value == strV.value
 }
