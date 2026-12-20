@@ -144,7 +144,8 @@ func (ap *TAFArgumentParser) CanParse(arg string) bool {
 		last := l.popStack()
 		i, ok := last.(*mine.IntegerStackValue)
 		if !ok {
-			panic("cannot cast to int in the parser")
+			ap.OnError = true
+			return false
 		}
 		ap.IntValue = i.GetValue()
 	}
