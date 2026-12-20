@@ -344,7 +344,6 @@ errorExit:
 	}
 	p.ExitRule()
 	return localctx
-	goto errorExit // Trick to prevent compiler error if the label is not used
 }
 
 // IExpressionContext is an interface to support dynamic dispatch.
@@ -1857,7 +1856,6 @@ errorExit:
 	}
 	p.UnrollRecursionContexts(_parentctx)
 	return localctx
-	goto errorExit // Trick to prevent compiler error if the label is not used
 }
 
 // IVar_expressionContext is an interface to support dynamic dispatch.
@@ -1974,7 +1972,6 @@ errorExit:
 	}
 	p.ExitRule()
 	return localctx
-	goto errorExit // Trick to prevent compiler error if the label is not used
 }
 
 // IIndx_exprContext is an interface to support dynamic dispatch.
@@ -2235,7 +2232,6 @@ errorExit:
 	}
 	p.ExitRule()
 	return localctx
-	goto errorExit // Trick to prevent compiler error if the label is not used
 }
 
 // IVar_pathContext is an interface to support dynamic dispatch.
@@ -2412,7 +2408,6 @@ errorExit:
 	}
 	p.ExitRule()
 	return localctx
-	goto errorExit // Trick to prevent compiler error if the label is not used
 }
 
 // IJsonpath_exprContext is an interface to support dynamic dispatch.
@@ -2544,7 +2539,6 @@ errorExit:
 	}
 	p.ExitRule()
 	return localctx
-	goto errorExit // Trick to prevent compiler error if the label is not used
 }
 
 // IIdentifierWithQualifierContext is an interface to support dynamic dispatch.
@@ -2768,7 +2762,6 @@ errorExit:
 	}
 	p.ExitRule()
 	return localctx
-	goto errorExit // Trick to prevent compiler error if the label is not used
 }
 
 // IIndex_expressionContext is an interface to support dynamic dispatch.
@@ -2881,7 +2874,6 @@ func (p *TafexprParser) Index_expression() (localctx IIndex_expressionContext) {
 		p.expression(0)
 	}
 
-errorExit:
 	if p.HasError() {
 		v := p.GetError()
 		localctx.SetException(v)
@@ -2891,7 +2883,6 @@ errorExit:
 	}
 	p.ExitRule()
 	return localctx
-	goto errorExit // Trick to prevent compiler error if the label is not used
 }
 
 // IParenthesisExpressionContext is an interface to support dynamic dispatch.
@@ -3046,7 +3037,6 @@ errorExit:
 	}
 	p.ExitRule()
 	return localctx
-	goto errorExit // Trick to prevent compiler error if the label is not used
 }
 
 // IJsonContext is an interface to support dynamic dispatch.
@@ -3236,7 +3226,6 @@ errorExit:
 	}
 	p.ExitRule()
 	return localctx
-	goto errorExit // Trick to prevent compiler error if the label is not used
 }
 
 // IObjContext is an interface to support dynamic dispatch.
@@ -3492,7 +3481,6 @@ errorExit:
 	}
 	p.ExitRule()
 	return localctx
-	goto errorExit // Trick to prevent compiler error if the label is not used
 }
 
 // IPairContext is an interface to support dynamic dispatch.
@@ -3635,7 +3623,6 @@ errorExit:
 	}
 	p.ExitRule()
 	return localctx
-	goto errorExit // Trick to prevent compiler error if the label is not used
 }
 
 // IArrContext is an interface to support dynamic dispatch.
@@ -3852,7 +3839,6 @@ errorExit:
 	}
 	p.ExitRule()
 	return localctx
-	goto errorExit // Trick to prevent compiler error if the label is not used
 }
 
 // IValueContext is an interface to support dynamic dispatch.
@@ -4041,7 +4027,6 @@ errorExit:
 	}
 	p.ExitRule()
 	return localctx
-	goto errorExit // Trick to prevent compiler error if the label is not used
 }
 
 func (p *TafexprParser) Sempred(localctx antlr.RuleContext, ruleIndex, predIndex int) bool {
