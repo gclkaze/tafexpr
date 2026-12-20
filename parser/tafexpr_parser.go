@@ -2874,7 +2874,6 @@ func (p *TafexprParser) Index_expression() (localctx IIndex_expressionContext) {
 		p.expression(0)
 	}
 
-errorExit:
 	if p.HasError() {
 		v := p.GetError()
 		localctx.SetException(v)
