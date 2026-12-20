@@ -178,7 +178,6 @@ func (l *TAFArgumentListener) _pop() any {
 		return i.GetValue()
 	}
 	panic(888)
-	return -1
 }
 
 func (l *TAFArgumentListener) popStack() stackvalue.StackValue {
@@ -213,7 +212,6 @@ func (l *TAFArgumentListener) popFloat() float64 {
 		return float64(i.GetValue())
 	}
 	panic(444)
-	return -1
 }
 
 func (l TAFArgumentListener) castToFloat(unkn any) (res float64, err error) {
